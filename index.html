@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A Letter of Life</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to bottom, #184f6b, #717880);
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .letter {
+            font-size: 120px;
+            animation: float 2s infinite;
+            cursor: pointer;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0); }
+        }
+
+        .hint {
+            margin-top: 20px;
+            opacity: 0.8;
+            font-size: 1.1em;
+        }
+
+        .scripture {
+            margin-top: 40px;
+            font-size: larger;
+            line-height: 1.6;
+            max-width: 500px;
+            font-style: italic;
+            color: rgba(2, 2, 2, 0.571);
+            border-radius: 10px;
+        }
+
+        .scripture strong {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Letter -->
+    <a href="main.html" class="letter">✉️</a>
+    <div class="hint">Click the letter</div>
+
+    <!-- Scripture -->
+    <div class="scripture">
+        <strong>Ether 12:12</strong> - For if there be no faith among the children of men, God can do no miracle among them; wherefore, he showed not himself until after their faith.
+    </div>
+
+</body>
+</html>
